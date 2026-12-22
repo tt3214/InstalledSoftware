@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Installed Software List">
+  <rect width="256" height="256" rx="56" fill="#3F6212"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="52" y="48" width="152" height="160" rx="16"/>
+    <path d="M92 96h4M92 128h4M92 160h4"/>
+    <path d="M120 96h52M120 128h52M120 160h52"/>
+  </g>
+</svg>
